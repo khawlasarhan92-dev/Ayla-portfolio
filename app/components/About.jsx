@@ -13,7 +13,7 @@ const About = ({isDarkMode}) => {
     },
     {
       title: "Specialization",
-      description: "Cross-Platform Mobile Applications"
+      description: "Flutter Development & UI/UX-Focused Experiences"
     },
     {
       title: "Architecture",
@@ -62,15 +62,15 @@ const About = ({isDarkMode}) => {
               className='text-5xl font-Ovo mb-10'>About Me</motion.h2>
 
             <p className='font-Ovo max-w-full lg:max-w-2xl text-sm sm:text-base leading-relaxed'>
-              I am a <strong>Flutter Mobile Application Developer</strong> with <strong>3+ years of experience</strong> building scalable and high-performance cross-platform applications using Flutter and Dart.
+              I am a <strong>Flutter Developer and UI/UX Designer</strong> with <strong>3+ years of experience</strong> bringing mobile design and development together to create intuitive cross-platform applications.
 
               <br/><br/>
 
-              My expertise includes <strong>BLoC/Cubit, GetX, Clean Architecture, and SOLID principles</strong>, with hands-on experience integrating RESTful APIs and backend services using Laravel, PHP, and MySQL.
+              I translate <strong>Figma designs</strong> into responsive mobile experiences, then build them with Flutter and Dart. My development expertise includes <strong>BLoC/Cubit, GetX, Clean Architecture, and SOLID principles</strong>, alongside RESTful API integration with Laravel, PHP, and MySQL.
 
               <br/><br/>
 
-              I specialize in transforming Figma designs into responsive mobile experiences, supporting both <strong>Arabic (RTL) and English (LTR)</strong> interfaces, and developing reliable applications with clean and maintainable code.
+              I focus on clear, consistent interfaces that support both <strong>Arabic (RTL) and English (LTR)</strong>, while keeping the underlying applications reliable and maintainable.
             </p>
 
             <motion.ul

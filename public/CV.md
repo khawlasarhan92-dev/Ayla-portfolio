@@ -1,6 +1,6 @@
 # ALAA AKRAM SARHAN
 
-Flutter Developer | Mobile Application Development
+Flutter Developer & UI/UX Designer | Mobile Application Development
 
 alaa.srh123@gmail.com | +963 991 926 900 | [GitHub](https://github.com/aylasrhan)
 
@@ -9,18 +9,18 @@ Location: Damascus, Syria
 
 ## PROFESSIONAL SUMMARY
 
-Flutter Mobile Application Developer with 3+ years of experience building scalable, high-performance cross-platform
-applications using Flutter and Dart. Proven expertise in state management (BLoC/Cubit, GetX), Clean Architecture,
-and SOLID principles. Experienced in translating Figma designs into adaptive RTL/LTR interfaces, integrating RESTful
-APIs with Laravel/MySQL backends, and implementing real-time audio/video communication. Proficient in leveraging
-AI-assisted development tools (Cursor, GitHub Copilot) with deep architectural verification to deliver clean, maintainable
-production code.
+UI/UX-focused Flutter Developer with 3+ years of experience building polished, high-performance cross-platform
+mobile applications. Bridges design and engineering by turning Figma concepts into responsive interfaces for Arabic
+(RTL) and English (LTR) users, then bringing those experiences to life with Flutter and Dart. Skilled in BLoC/Cubit,
+GetX, Clean Architecture, and SOLID principles, with hands-on experience integrating Laravel/MySQL REST APIs and
+real-time audio/video features. Delivers maintainable production code while using AI-assisted tools with careful
+architectural review.
 
 
 ## TECHNICAL SKILLS
 
 
-- Mobile Development: Flutter, Dart, Responsive UI (Phone/Tablet, RTL/LTR), Figma to Code, Local Caching,
+- Mobile Development & UI/UX: Flutter, Dart, Figma to Code, Responsive UI (Phone/Tablet, RTL/LTR), Local Caching,
 Flutter ScreenUtil.
 
 - State Management & Architecture: BLoC / Cubit, GetX, Clean Architecture, SOLID Principles.

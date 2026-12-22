@@ -8,8 +8,8 @@ const Services = () => {
 
   const services = [
     {
-      title: "Mobile App Development",
-      description: "Building scalable and high-performance cross-platform mobile applications using Flutter and Dart.",
+      title: "UI/UX Design & Flutter Development",
+      description: "Turning Figma designs into intuitive, polished cross-platform mobile apps with Flutter and Dart.",
       iconClass: "bg-rose-100 text-rose-600 dark:bg-rose-400/15 dark:text-rose-300",
       icon: (
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -44,8 +44,8 @@ const Services = () => {
       )
     },
     {
-      title: "Responsive UI Development",
-      description: "Transforming Figma designs into adaptive mobile interfaces with RTL and LTR language support.",
+      title: "Responsive RTL/LTR Interfaces",
+      description: "Creating adaptive interfaces with consistent Arabic RTL and English LTR experiences across mobile screens.",
       iconClass: "bg-emerald-100 text-emerald-600 dark:bg-emerald-400/15 dark:text-emerald-300",
       icon: (
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -86,7 +86,7 @@ const Services = () => {
         whileInView={{opacity:1}}
         transition={{duration:0.75 ,delay:0.7}}
         className='text-center max-w-2xl mx-auto mt-5 mb-12 font-Ovo text-sm sm:text-base'>
-        I develop scalable and responsive cross-platform mobile applications, focusing on clean architecture, efficient state management, and seamless user experiences.
+        I combine UI/UX design with Flutter development to create intuitive, responsive mobile experiences—from Figma concepts to polished, production-ready applications.
       </motion.p>
 
       <motion.div
